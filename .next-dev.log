@@ -1,0 +1,172 @@
+
+> luxora-hotel-booking@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.13
+   - Local:        http://localhost:3000
+   - Network:      http://10.225.81.35:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\D:\HTML\Hotel\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\D:\HTML\Hotel\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+ ✓ Ready in 31.7s
+ ○ Compiling /api/auth/register ...
+ ✓ Compiled /api/auth/register in 27.5s (265 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz'
+ ⚠ Cross origin request detected from 10.225.81.35 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ○ Compiling /contact ...
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled /testimonials in 71.4s (860 modules)
+ GET /contact 200 in 10858ms
+ ○ Compiling /api/auth/me ...
+ ✓ Compiled /api/auth/me in 1895ms (271 modules)
+ GET /api/auth/me 200 in 6379ms
+ GET /contact 200 in 1574ms
+ GET /api/auth/me 304 in 313ms
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz'
+ ✓ Compiled / in 12.4s (977 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz'
+ ○ Compiling /api/rooms ...
+ ✓ Compiled /api/rooms in 1654ms (240 modules)
+ GET /api/rooms?featured=true 304 in 2007ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz'
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 4.4s (902 modules)
+ GET /admin 200 in 8532ms
+ ○ Compiling /api/auth/me ...
+ ✓ Compiled /api/auth/me in 1182ms (287 modules)
+ GET /api/auth/me 401 in 5886ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.2s (987 modules)
+ ○ Compiling /api/auth/login ...
+ ✓ Compiled /api/auth/login in 1906ms (286 modules)
+TypeError: users.find is not a function
+    at Object.findByEmail (utils\repositories.ts:72:20)
+    at async login (controllers\authController.ts:49:16)
+    at async eval (utils\api.ts:23:14)
+  70 |     if (useFileDb) {
+  71 |       const users = await readUsers();
+> 72 |       return users.find((user) => user.email === email.toLowerCase()) || null;
+     |                    ^
+  73 |     }
+  74 |
+  75 |     const user = await User.findOne({ email: email.toLowerCase() }).lean();
+ POST /api/auth/login 500 in 3148ms
+ GET / 200 in 2045ms
+ ○ Compiling /api/rooms ...
+ ✓ Compiled /api/rooms in 1618ms (289 modules)
+ GET /api/rooms?featured=true 304 in 2694ms
+ GET /api/auth/me 401 in 2713ms
+TypeError: users.find is not a function
+    at Object.findByEmail (utils\repositories.ts:72:20)
+    at async login (controllers\authController.ts:49:16)
+    at async eval (utils\api.ts:23:14)
+  70 |     if (useFileDb) {
+  71 |       const users = await readUsers();
+> 72 |       return users.find((user) => user.email === email.toLowerCase()) || null;
+     |                    ^
+  73 |     }
+  74 |
+  75 |     const user = await User.findOne({ email: email.toLowerCase() }).lean();
+ POST /api/auth/login 500 in 339ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz'
+TypeError: users.find is not a function
+    at Object.findByEmail (utils\repositories.ts:72:20)
+    at async login (controllers\authController.ts:49:16)
+    at async eval (utils\api.ts:23:14)
+  70 |     if (useFileDb) {
+  71 |       const users = await readUsers();
+> 72 |       return users.find((user) => user.email === email.toLowerCase()) || null;
+     |                    ^
+  73 |     }
+  74 |
+  75 |     const user = await User.findOne({ email: email.toLowerCase() }).lean();
+ POST /api/auth/login 500 in 570ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 2.8s (984 modules)
+ ✓ Compiled /api/auth/register in 242ms (284 modules)
+TypeError: users.find is not a function
+    at Object.findByEmail (utils\repositories.ts:72:20)
+    at async register (controllers\authController.ts:26:24)
+    at async eval (utils\api.ts:23:14)
+  70 |     if (useFileDb) {
+  71 |       const users = await readUsers();
+> 72 |       return users.find((user) => user.email === email.toLowerCase()) || null;
+     |                    ^
+  73 |     }
+  74 |
+  75 |     const user = await User.findOne({ email: email.toLowerCase() }).lean();
+ POST /api/auth/register 500 in 1077ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz'
+ GET / 200 in 630ms
+ ✓ Compiled /api/auth/me in 100ms (239 modules)
+ ✓ Compiled (285 modules)
+ GET /api/rooms?featured=true 304 in 264ms
+ GET /api/auth/me 401 in 264ms
+ GET / 200 in 524ms
+ GET /api/rooms?featured=true 304 in 14ms
+ GET /api/auth/me 401 in 15ms
+ ✓ Compiled in 324ms (691 modules)
+ ✓ Compiled in 256ms (691 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz'
+ ✓ Compiled in 204ms (691 modules)
+ GET / 200 in 278ms
+ GET /api/rooms?featured=true 304 in 10ms
+ GET /api/auth/me 401 in 14ms
+ ✓ Compiled /rooms in 420ms (982 modules)
+ GET /api/rooms 200 in 49ms
+ GET /api/rooms?type=f 200 in 9ms
+ GET /api/rooms?type=fa 200 in 8ms
+ GET /api/rooms?type=fam 200 in 10ms
+ GET /api/rooms?type=fami 200 in 9ms
+ GET /api/rooms?type=famil 200 in 9ms
+ GET /api/rooms?type=family 200 in 11ms
+ GET /api/rooms?type=family&minPrice=1 200 in 13ms
+ GET /api/rooms?type=family&minPrice=10 200 in 11ms
+ GET /api/rooms?type=family&minPrice=100 200 in 9ms
+ GET /api/rooms?type=family&minPrice=1000 200 in 9ms
+ GET /api/rooms?type=family&minPrice=100 304 in 9ms
+ GET /api/rooms?type=family&minPrice=100%24 200 in 10ms
+ GET /api/rooms?type=family&minPrice=00%24 200 in 9ms
+ GET /api/rooms?type=family&minPrice=500%24 200 in 12ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=1 200 in 9ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=10 200 in 8ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=100 200 in 10ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=1000 200 in 9ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=1000%25 200 in 8ms
+ GET /api/rooms?type=family&guests=M&minPrice=500%24&maxPrice=1000%25 200 in 11ms
+ GET /api/rooms?type=family&guests=Mu&minPrice=500%24&maxPrice=1000%25 200 in 9ms
+ GET /api/rooms?type=family&guests=Mux&minPrice=500%24&maxPrice=1000%25 200 in 8ms
+ GET /api/rooms?type=family&guests=Muxt&minPrice=500%24&maxPrice=1000%25 200 in 7ms
+ GET /api/rooms?type=family&guests=Muxto&minPrice=500%24&maxPrice=1000%25 200 in 11ms
+ GET /api/rooms?type=family&guests=Muxtor&minPrice=500%24&maxPrice=1000%25 200 in 8ms
+ GET /api/rooms?type=family&guests=Muxtorj&minPrice=500%24&maxPrice=1000%25 200 in 10ms
+ GET /api/rooms?type=family&guests=Muxtorjo&minPrice=500%24&maxPrice=1000%25 200 in 9ms
+ GET /api/rooms?type=family&guests=Muxtorjon&minPrice=500%24&maxPrice=1000%25 200 in 9ms
+ GET /api/rooms?type=family&guests=Muxtorjo&minPrice=500%24&maxPrice=1000%25 304 in 7ms
+ GET /api/rooms?type=family&guests=Muxtorj&minPrice=500%24&maxPrice=1000%25 304 in 10ms
+ GET /api/rooms?type=family&guests=Muxtor&minPrice=500%24&maxPrice=1000%25 304 in 9ms
+ GET /api/rooms?type=family&guests=Muxto&minPrice=500%24&maxPrice=1000%25 304 in 7ms
+ GET /api/rooms?type=family&guests=Muxt&minPrice=500%24&maxPrice=1000%25 304 in 9ms
+ GET /api/rooms?type=family&guests=Mux&minPrice=500%24&maxPrice=1000%25 304 in 9ms
+ GET /api/rooms?type=family&guests=Mu&minPrice=500%24&maxPrice=1000%25 304 in 8ms
+ GET /api/rooms?type=family&guests=M&minPrice=500%24&maxPrice=1000%25 304 in 8ms
+ GET /api/rooms?type=family&minPrice=500%24&maxPrice=1000%25 304 in 9ms
+ GET /api/rooms?type=family&guests=2&minPrice=500%24&maxPrice=1000%25 200 in 12ms
+ ○ Compiling /booking ...
+ ✓ Compiled /booking in 1530ms (1038 modules)
+ ✓ Compiled /api/rooms/[id] in 120ms (289 modules)
+ GET /api/rooms/turkiston-grand-suite 200 in 203ms
+ GET /api/rooms?featured=true 304 in 13ms
+ ✓ Compiled /admin in 422ms (1050 modules)
+ GET /admin 200 in 1016ms
+ ✓ Compiled /api/auth/me in 164ms (339 modules)
+ GET /api/auth/me 401 in 253ms
+ ✓ Compiled /login in 390ms (1100 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\client-development\1.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz_' -> 'D:\HTML\Hotel\.next\cache\webpack\server-development\0.pack.gz'
